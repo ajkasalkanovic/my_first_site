@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<title>Svijet umjetnosti</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Times New Roman", serif;
+        font-size: 14px;
+        background: #f4f4f4;
+    }
+
+    header {
+        text-align: center;
+        background: white;
+        padding: 20px;
+    }
+
+    h1 { margin: 0; }
+    .slogan { font-style: italic; }
+
+    nav {
+        background: #111;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    nav button {
+        background: none;
+        border: none;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    nav button:hover {
+        color: gold;
+    }
+
+    section {
+        display: none;
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .active { display: block; }
+
+    .card {
+        background: white;
+        padding: 15px;
+        margin-top: 15px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #111;
+        color: white;
+        margin-top: 20px;
+    }
+
+    .social img {
+        width: 30px;
+        margin: 5px;
+        cursor: pointer;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎨 Svijet umjetnosti</h1>
+    <p class="slogan">Mašta može svašta</p>
+</header>
+
+<!-- MENI -->
+<nav>
+    <button onclick="show('pocetna')">Početna</button>
+    <button onclick="show('onama')">O nama</button>
+    <button onclick="show('aktuelnosti')">Aktuelnosti</button>
+    <button onclick="show('kontakt')">Kontakt</button>
+    <button onclick="show('vrste')">Vrste umjetnosti</button>
+    <button onclick="show('privacy')">Privacy</button>
+</nav>
+
+<!-- POČETNA -->
+<section id="pocetna" class="active">
+<div class="card">
+<h2>Početna</h2>
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305">
+<img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb">
+
+<p><i>“Umjetnost nije ono što vidiš, nego ono što natjeraš druge da vide.”</i></p>
+<p><i>“Kreativnost je inteligencija koja se zabavlja.”</i></p>
+
+</div>
+</section>
+
+<!-- O NAMA -->
+<section id="onama">
+<div class="card">
+<h2>O nama</h2>
+
+<p><b>Misija:</b> Naša misija je približiti umjetnost svima, posebno mladima, i pokazati da svako može biti kreativan na svoj način kroz slikarstvo, muziku, ples i digitalne forme izražavanja.</p>
+
+<p><b>Vizija:</b> Naša vizija je stvaranje zajednice koja cijeni umjetnost, gdje kreativnost nema granica, te gdje se tradicionalna i moderna umjetnost spajaju u inspirativan prostor za učenje i izražavanje.</p>
+
+</div>
+</section>
+
+<!-- AKTUELNOSTI -->
+<section id="aktuelnosti">
+<div class="card">
+<h2>Aktuelnosti</h2>
+
+<p><b>Slikarstvo:</b> nove izložbe savremenih umjetnika.</p>
+<p><b>Digitalna umjetnost:</b> AI generisani radovi postaju trend.</p>
+<p><b>Muzika:</b> novi muzički festivali u Evropi.</p>
+<p><b>Strip:</b> popularnost manga i superhero serijala raste.</p>
+<p><b>Ples:</b> moderni plesni trendovi na TikToku.</p>
+<p><b>Skulptura:</b> inovativni materijali u modernoj umjetnosti.</p>
+
+</div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+<div class="card">
+<h2>Kontakt</h2>
+
+<p>Email: umjetnost@gmail.com</p>
+<p>Mobitel: +387 66 123 456</p>
+<p>Lokacija: Banja Luka</p>
+
+<iframe src="https://www.google.com/maps?q=Banja+Luka&output=embed"></iframe>
+
+</div>
+</section>
+
+<!-- VRSTE -->
+<section id="vrste">
+<div class="card">
+<h2>Vrste umjetnosti</h2>
+
+<p>Klikni kategoriju:</p>
+
+<button onclick="showArt('slikarstvo')">Slikarstvo</button>
+<button onclick="showArt('digitalna')">Digitalna</button>
+<button onclick="showArt('muzika')">Muzika</button>
+<button onclick="showArt('strip')">Strip</button>
+<button onclick="showArt('ples')">Ples</button>
+<button onclick="showArt('skulptura')">Skulptura</button>
+</div>
+
+<div id="slikarstvo" class="card">
+<h3>Slikarstvo</h3>
+<img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968">
+<p>Umjetnost boja i platna.</p>
+</div>
+
+<div id="digitalna" class="card">
+<h3>Digitalna umjetnost</h3>
+<img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f">
+<p>Kreiranje na računaru i tabletima.</p>
+</div>
+
+<div id="muzika" class="card">
+<h3>Muzika</h3>
+<img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+<p>Zvuk kao umjetnost.</p>
+</div>
+
+<div id="strip" class="card">
+<h3>Strip</h3>
+<img src="https://images.unsplash.com/photo-1612036782180-6f0b6b0a7b2a">
+<p>Priče kroz slike.</p>
+</div>
+
+<div id="ples" class="card">
+<h3>Ples</h3>
+<img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e">
+<p>Pokret i emocija.</p>
+</div>
+
+<div id="skulptura" class="card">
+<h3>Skulptura</h3>
+<img src="https://images.unsplash.com/photo-1520697222861-7e4b1b7c0b4b">
+<p>Oblikovanje materijala.</p>
+</div>
+
+</section>
+
+<!-- PRIVACY POLICY -->
+<section id="privacy">
+<div class="card">
+<h2>Privacy Policy</h2>
+<p>Ovaj sajt ne prikuplja lične podatke korisnika. Svi podaci prikazani na sajtu služe isključivo u edukativne svrhe.</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>Pratite nas:</p>
+
+<div class="social">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733558.png">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733646.png">
+</div>
+
+<p>© 2026 Svijet umjetnosti</p>
+</footer>
+
+<script>
+function show(id) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(s => s.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+
+function showArt(id) {
+    let arts = document.querySelectorAll("#vrste .card");
+    arts.forEach(a => {
+        if(a.id) a.style.display = "none";
+    });
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
